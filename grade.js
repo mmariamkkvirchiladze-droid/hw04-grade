@@ -19,9 +19,10 @@ for (const score of scores) {
         grade = "C";
     } else if (score >= 60) {
         grade = "D";
-    } else {
+    } else if (score >= 51) {
+        grade = "E";
+    } else 
         grade = "F";
-    }
 
     // მეორე ნაბიჯი - ჩაბარების სტატუსი
     const status = score >= 51 ? "passed" : "not passed";
@@ -42,6 +43,9 @@ for (const score of scores) {
             break;
         case "D":
             message = "You passed!";
+            break;
+        case "E":
+            message = "You Passed!"
             break;
         case "F":
             message = "You failed!";
